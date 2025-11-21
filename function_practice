@@ -1,0 +1,188 @@
+# # def primenumber(a):
+# #     if(a%2==0):
+# #         print("it is prime number")
+# #     else:
+# #         print("it is not a prime number")
+
+# # num = int(input("enter you no"))   
+# # primenumber(num)    
+
+
+# # def sumofnumber(a):
+# #     total=0
+# #     for i in range(1,a+1):
+# #         total+=i
+# #     print("sum of number",total)
+
+# # num= int(input("enter your no"))
+# # sumofnumber(num)
+
+  
+# # def greet(a):
+# #     print("Hello,", name)
+
+# # name = input("enter your name")
+# # greet(name)         
+
+
+# # def factorial(n):
+# #     if n == 0 or n == 1:
+# #         return 1
+# #     else:
+# #         return n * factorial(n-1)
+
+# # num = int(input("enter your number = "))
+
+# # print(f" Factorial of {num} is :", factorial(num))
+    
+
+
+# # def primes_in_range(start, end):
+# #     primes = []
+# #     for num in range(start, end + 1):
+# #         if num > 1:
+# #             for i in range(2, int(num ** 0.5) + 1):
+# #                 if num % i == 0:
+# #                     break
+# #             else:
+# #                 primes.append(num)
+# #     return primes
+
+# # print(primes_in_range(10, 50))
+
+
+
+# # def even(start,end):
+# #     even = []
+# #     for num in range(start,end+1):
+# #         if num %2==0:
+# #             print("even number =",num)
+# #         else:
+# #             print("odd number",num)    
+
+# # a= int(input("enter your number"))
+# # b= int(input("enter your number"))
+
+# # even(a,b)
+
+
+# def sumofsquare(numbers):
+#     total = 0   
+
+
+
+#     for digit in numbers:
+#      total += digit**2
+#     print("the sum of sqaure")
+
+#     return total
+
+
+# a = int(input("no"))    
+# b = int(input("no"))
+# c = int(input("no"))
+
+# Define the function
+# def sum_of_squares(numbers):
+#     total = 0 
+    
+    
+#     for n in numbers:
+#         total += n ** 2    
+#     return total 
+
+
+
+# nums = [1, 2, 3, 4, 5]
+# result = sum_of_squares(nums)
+
+# print("The sum of squares is:", result)
+
+
+
+# def sum_of_positive_squares(numbers):
+#     total = 0
+#     for n in numbers:
+#         if n < 0:
+#             continue 
+#         total += n ** 2
+#     return total
+
+
+
+# nums = [5,-5,-4,5,7,10,-15]
+# result = sum_of_positive_squares(nums)
+
+# print("The sum of positive squares is:", result)
+
+
+
+# print("add 1")
+# print("subtract 2")
+# print("multiply 3")
+# print("divide 4")
+
+# num1 = int(input("enter your number = "))
+
+# choice = int(input("enter yur choice 1, 2, 3 ,4 ="))
+
+# num2 = int(input("enter your number2 = "))
+
+# if choice == 1:
+#     print("add=",num1+num2)
+# elif choice ==2:
+#       print("subtract=",num1-num2)
+# elif choice == 3:
+#      print("multiply=",num1*num2)     
+# elif choice == 4:
+#       if num2 == 0:
+#           print("0")
+#       else:
+#         print("divide = ", num1/num2)
+# else:
+#      print("invaild choice")
+
+
+
+
+# def find_percentage(mark, whole):
+#     return (mark / whole) * 100 
+
+# a= int(input("enter your number"))
+# b= int(input("total mrks"))
+
+# print(find_percentage(a,b)) 
+
+
+# def marks():
+#     eng = int(input("enter your eng number = "))
+#     math =  int(input("enter your math number = "))
+#     hindi =  int(input("enter your hindi number = "))
+#     science =  int(input("enter your science number = "))
+#     totalsubject = int(input("no of subject"))
+
+#     result= (eng+hindi+science+math)/totalsubject
+#     print("percentage =",result)
+
+# marks()    
+   
+
+# def badword(texts):
+#     bannedword = ("drug")
+#     if texts == bannedword:
+#         print(f" inapporites word : {(bannedword)}")
+#     else:
+#         print("text is clean")
+
+# a = input("enter your word = ")
+# badword(a)        
+
+
+
+# def word_counter(text):
+#     a = len(text)
+#     print("total number of word", a)
+
+# b = input("enter your query")
+# word_counter(b)
+
